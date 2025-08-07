@@ -1,0 +1,25 @@
+# Trong Schema Tôi viết sai phải sửa từ Type -> type
+
+# 3 Trường hợp mà trong try catch mà catch sẽ hoạt động là
+1. Sử dụng throw new Error()
+2. Lỗi mạng không kết nối thành công - Kiểu mất mạng
+3. Hủy request bằng AbortController
+
+# PUT sẽ xóa tát cả tài nguyên và tạo tài nguyên mới dựa theo dữ liệu ban gửi bên trong objectID
+# Patch là để update tài nguyên theo $set mà bạn gửi dựa theo objectID
+
+Nếu cố một 
+field = "title"
+value = "content"
+
+// ❌ Cách này tạo key literal "field"
+let obj1 = { field: value };
+console.log(obj1); 
+// { field: "Hello" }  <-- key literal "field"T
+
+// ✅ Cách này dùng giá trị của biến field
+let obj2 = { [field]: value };
+console.log(obj2); 
+// { title: "Hello" }  <-- key từ biến field
+
+Với project nhỏ
